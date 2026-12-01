@@ -1024,6 +1024,35 @@
           "why": "Cassian and Joris Voorn played it early in their Tomorrowland Freedom Stage b2b (26 Jul 2026), two tracks before Cassian's SOS; Come To Life from your crate came later in the set. Argy is already in your crate with Voices In My Head."
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "picks": [
+        {
+          "key": "ti-sto-rvn-raven",
+          "title": "RVN (Raven)",
+          "artists": "Tiësto",
+          "spotify": "0SWSe8vswFpBkStUsi8k6L",
+          "lane": "dark",
+          "why": "Kevin de Vries played this right before The Sign (his remix, in your crate) at Tomorrowland Brasil 2025, with Entrance and Metro following. A tested lead-in to that run."
+        },
+        {
+          "key": "michael-bibi-lets-get-high",
+          "title": "Lets Get High",
+          "artists": "Michael Bibi",
+          "spotify": "2QhWUUeC1C53aycexa4M1u",
+          "lane": "groovy",
+          "why": "Bibi opened his Circoloco Amsterdam set (Sep 2026) with this a few tracks before Mystery of Raw, and later Throw (Slam's RTM Remix), both in your crate."
+        },
+        {
+          "key": "kevin-de-vries-y-do-i-arrakeen",
+          "title": "Arrakeen",
+          "artists": "Kevin de Vries, Y do I",
+          "spotify": "3hPgrNnrNfibAb5JZYpvXo",
+          "lane": "dark",
+          "why": "Afterlife release Kevin de Vries played at Kompass Ghent right after Along Came Polly and a track after The Sign (KdV Remix). Another partner for your Kevin de Vries keeps."
+        }
+      ]
     }
   ],
   "history": [
