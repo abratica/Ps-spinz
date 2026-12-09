@@ -1256,6 +1256,35 @@
           "why": "Cassian played it in his Brooklyn Storehouse 2026 set, shortly after Late at Night and the Love Parade track from your crate. SLVR also co-did the Another World remix you kept. At 132 BPM it's one to lift the energy late in a set."
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "picks": [
+        {
+          "key": "argy-omnya-aria",
+          "title": "Aria",
+          "artists": "Argy, Omnya",
+          "spotify": "3M1r9ilL53PLcrLdIuyZ4J",
+          "lane": "dark",
+          "why": "Innellea played it in his EDC Las Vegas 2026 set. It's a natural partner for Voices In My Head, the Argy track you kept."
+        },
+        {
+          "key": "marc-houle-beltran-funky-bassline-beltran-remix",
+          "title": "Funky Bassline (Beltran Remix)",
+          "artists": "Marc Houle, Beltran",
+          "spotify": "7qXHc4Fo85ZqeXQ2ZLNhoJ",
+          "lane": "groovy",
+          "why": "Dennis Cruz and Seth Troxler played it at Ultra Miami 2026. Beltran plays b2b with Michael Bibi, and this bass-led groover sits next to Hydroponic and Mystery of Raw."
+        },
+        {
+          "key": "dosem-prok-fitch-whispers",
+          "title": "Whispers",
+          "artists": "Dosem, Prok & Fitch",
+          "spotify": "2p5xspTTGBEgzUsPRmf44Z",
+          "lane": "dark",
+          "why": "Mathame played it in his Soho Seoul 2026 set, right before a Mind Dimension remix. At 7:26 with a slow build, it works as an opener for the dark lane."
+        }
+      ]
     }
   ],
   "history": [
