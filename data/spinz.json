@@ -1285,6 +1285,35 @@
           "why": "Mathame played it in his Soho Seoul 2026 set, right before a Mind Dimension remix. At 7:26 with a slow build, it works as an opener for the dark lane."
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "picks": [
+        {
+          "key": "solymar-megamen-all-i-need",
+          "title": "All I Need",
+          "artists": "SolyMar, Megamen",
+          "spotify": "710hoSfUf62L7FUWvIEJpH",
+          "lane": "groovy",
+          "why": "Hot Since 82 opened his Mixmag Lab London 2026 set with it, and Mind Against played it in their 10-hour Thuishaven 2025 set. It fills the opener slot on the groovy side."
+        },
+        {
+          "key": "adam-beyer-bart-skils-your-mind-massano-doriann-remix",
+          "title": "Your Mind (Massano & Doriann Remix)",
+          "artists": "Adam Beyer, Bart Skils",
+          "spotify": "4FHYmTjR5Koj50mLPTp7hR",
+          "lane": "dark",
+          "why": "Cassian played it in his Brooklyn Storehouse 2026 set, right after A Feeling I Miss; the same set had Come To Life, Late At Night and Rainmaker from your crate."
+        },
+        {
+          "key": "joris-voorn-roddy-lima-taylr-renee-machine",
+          "title": "Machine",
+          "artists": "Joris Voorn, Roddy Lima, Taylr Renee",
+          "spotify": "6SkahbG67GrZCRqq0K3tRZ",
+          "lane": "dark",
+          "why": "Joris Voorn played it in his Awakenings 2026 b2b with Kevin de Vries, a set that also had Come To Life and the Solomun remix of Looking At Your Pager, both in your crate."
+        }
+      ]
     }
   ],
   "history": [
