@@ -1314,6 +1314,35 @@
           "why": "Joris Voorn played it in his Awakenings 2026 b2b with Kevin de Vries, a set that also had Come To Life and the Solomun remix of Looking At Your Pager, both in your crate."
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "picks": [
+        {
+          "key": "volkoder-all-night-long",
+          "title": "All Night Long",
+          "artists": "Volkoder",
+          "spotify": "6jTilt2nbqiHwm2gOhS46a",
+          "lane": "groovy",
+          "why": "CamelPhat and Adam Ten played it three times in their b2b at Space Miami (March 2026), the same set that had So Good with Kuuda. A groovy 128 BPM tool to lock in a run like Rainmaker or Cry For You."
+        },
+        {
+          "key": "deomid-shift-friction",
+          "title": "Shift Friction",
+          "artists": "Deomid",
+          "spotify": "18mUZBBrR2uNs1aULqezpS",
+          "lane": "dark",
+          "why": "Cassian dropped it two tracks after Come To Life in his 4.5-hour Club Space Miami sunrise set, and played two more Deomid tracks that night. A darker partner for Come To Life and Where I'm From."
+        },
+        {
+          "key": "chris-fortier-neil-kolo-all-i-got-chris-fortier-20yr-dub",
+          "title": "All I Got (Chris Fortier 20yr Dub)",
+          "artists": "Chris Fortier, Neil Kolo",
+          "spotify": "0ZHE798YWpTkDZ0qnEhvXb",
+          "lane": "dark",
+          "why": "Shows up in two sets from your DJs: Rafael Cerato's UNVRS Ibiza 2026 set and the CamelPhat b2b Adam Ten Space Miami set. A dubby, rolling bridge from the groovy lane into Sound Vibrate or Late At Night."
+        }
+      ]
     }
   ],
   "history": [
