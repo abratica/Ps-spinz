@@ -1343,6 +1343,35 @@
           "why": "Shows up in two sets from your DJs: Rafael Cerato's UNVRS Ibiza 2026 set and the CamelPhat b2b Adam Ten Space Miami set. A dubby, rolling bridge from the groovy lane into Sound Vibrate or Late At Night."
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "picks": [
+        {
+          "key": "anyma-chris-avantgarde-massano-eternity-massano-remix",
+          "title": "Eternity (Massano Remix)",
+          "artists": "Anyma, Chris Avantgarde, Massano",
+          "spotify": "55V7uCWhmnqsVcs8B9TH5V",
+          "lane": "dark",
+          "why": "Kevin de Vries played it three tracks after Anyma's Pictures Of You (in your crate) at Kompass, Ghent (Feb 2024). It's a club remix on Afterlife, not the vocal Anyma style you dropped with Out Of My Body."
+        },
+        {
+          "key": "kevin-de-vries-lehar-tokyo-nights",
+          "title": "Tokyo Nights",
+          "artists": "Kevin de Vries, Lehar",
+          "spotify": "5Qnlnqiq360QFO852tbYr0",
+          "lane": "dark",
+          "why": "Same Kompass set: Kevin de Vries played it two tracks before Pictures Of You. It's another partner for your Kevin de Vries keeps (Metro, Born Like That, Entrance)."
+        },
+        {
+          "key": "nico-de-andrea-baron-fr-d-prezzy-cassimm-kingston-groove-cassimm-extended-remix",
+          "title": "Kingston Groove (CASSIMM Extended Remix)",
+          "artists": "Nico de Andrea, Baron (FR), D - Prezzy, CASSIMM",
+          "spotify": "0SoAgV39nXkmMNg7UahhLZ",
+          "lane": "groovy",
+          "why": "Michael Bibi and Franky Rizardo played it at Robot Heart, Burning Man 2026, a few tracks after Mystery Of Raw, which you kept. The extended version runs about 5:36, which leaves room to mix in and out."
+        }
+      ]
     }
   ],
   "history": [
