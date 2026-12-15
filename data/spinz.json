@@ -1430,6 +1430,35 @@
           "why": "Two DJs from your list played it in 2026: Cassian in Brooklyn (right before Aveno's Red Lights) and Innellea at Bucht der Träumer (right after his Die Asche). A brighter crowd-pleaser like Max Styler's Touch in your crate."
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "picks": [
+        {
+          "key": "deep-dish-korolova-say-hello-korolova-extended-remix",
+          "title": "Say Hello (Korolova Extended Remix)",
+          "artists": "Deep Dish, Korolova",
+          "spotify": "66v9l7gUgujg33BGaKWlMJ",
+          "lane": "dark",
+          "why": "In the '33' set (CamelPhat, Anyma, Cassian and others) it came right after The Sign (Kevin de Vries Remix) from your crate, so the pair is already tested. 126 BPM, extended version for a long blend."
+        },
+        {
+          "key": "ae-ther-ravenous",
+          "title": "Ravenous",
+          "artists": "Ae:ther",
+          "spotify": "30uIbJZ4Dzx2Gyu28OLKvX",
+          "lane": "dark",
+          "why": "Mind Against played it at Habitat London (Afterlife), right after their Jericho and before Snake Eyes (Pavel Petrov & Peppou Remix), both in your inbox. Same Mind Against darkness as Late At Night in your crate."
+        },
+        {
+          "key": "daniel-steinberg-free-living-extended",
+          "title": "Free Living (Extended)",
+          "artists": "Daniel Steinberg",
+          "spotify": "47ZTFbwaduIKpduuoxYIYk",
+          "lane": "groovy",
+          "why": "CamelPhat and Adam Ten played it at Space Miami (Mar 2026) straight out of Volkoder's All Night Long, which is in your inbox; So Good and All I Got from that same set are in your inbox too. 127 BPM, groovy lane."
+        }
+      ]
     }
   ],
   "history": [
