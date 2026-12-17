@@ -1488,6 +1488,35 @@
           "why": "CamelPhat played it at Pacha Ibiza (June 2025) in the same stretch as Set Me Free and Born Like That, both in your crate; a dark rework of a house classic that bridges your two lanes."
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "picks": [
+        {
+          "key": "goom-gum-gothico",
+          "title": "Gothico",
+          "artists": "Goom Gum",
+          "spotify": "3EwYGbA0XMljz3Z5Beu87L",
+          "lane": "dark",
+          "why": "In his CURATED set, Solomun played this straight into Solomun & Anyma's Till I Die, which is already in your crate. A darker 122 BPM run-in to that track."
+        },
+        {
+          "key": "darco-76-cutie",
+          "title": "76 Cutie",
+          "artists": "Darco",
+          "spotify": "3bSaPlDsmuHoFprwQhuDoY",
+          "lane": "groovy",
+          "why": "In the same Solomun set, this came right out of Till I Die. A 7.5-minute groover for stepping from the dark lane back into the groovy one."
+        },
+        {
+          "key": "adam-sellouk-doriann-carnage",
+          "title": "Carnage",
+          "artists": "Adam Sellouk, Doriann",
+          "spotify": "3JZWwJC7eVIQHjOY310AtH",
+          "lane": "dark",
+          "why": "Solomun followed Kevin de Vries & Add-Us' Nami with this in that set. A 128 BPM peak-time option on the Kevin de Vries side of your crate (Entrance, Born Like That)."
+        }
+      ]
     }
   ],
   "history": [
