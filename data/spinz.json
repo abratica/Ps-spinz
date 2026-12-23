@@ -1662,6 +1662,35 @@
           "why": "Michael Bibi b2b Franky Rizardo played it right after MK's Burning (yesterday's pick) at Burning Man 2026, in the same set as Mystery of Raw. On Spotify it's the 5.5-minute original, so it has room to mix."
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "picks": [
+        {
+          "key": "hot-since-82-hot-s-groove",
+          "title": "Hot's Groove",
+          "artists": "Hot Since 82",
+          "spotify": "3VCsy2m4P14NmDiABJejvq",
+          "lane": "groovy",
+          "why": "Hot Since 82 played it in his 10 Year Retrospective at KOKO London, straight out of Funky Green Dogs' Fired Up. A long, rolling 123 BPM groover that gives you room to blend into Hydroponic or Rainmaker."
+        },
+        {
+          "key": "argy-mama-recluse-hot-since-82-remix",
+          "title": "Recluse (Hot Since 82 Remix)",
+          "artists": "Argy, MAMA",
+          "spotify": "0foMkX5AMcVpTS8jpgmhzG",
+          "lane": "dark",
+          "why": "Hot Since 82 played his own remix late in the same KOKO set, cutting it back and forth with Jeff Mills' Inner Life. It's Argy on the darker side at 124 BPM, a bridge from the groovy lane into Veins or Voices In My Head."
+        },
+        {
+          "key": "innellea-bounce-music-extended-mix",
+          "title": "Bounce Music (Extended Mix)",
+          "artists": "Innellea",
+          "spotify": "30CmBsLJ5eD3HUu0Qu2uow",
+          "lane": "dark",
+          "why": "Nothing But Love played it in his Wannda Circus set, in the same set as Come To Life and Where I'm From, both kept. The 130 BPM extended mix gives you a long intro to lift out of Late at Night."
+        }
+      ]
     }
   ],
   "history": [
