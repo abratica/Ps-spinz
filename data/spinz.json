@@ -1865,6 +1865,35 @@
           "why": "This was the first track in a 2026 melodic techno mix on set79, right before Kevin de Vries & Omiki's Gloria. At 124 BPM it could open a dark set before you move into the Cassian and Kevin de Vries tracks."
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "picks": [
+        {
+          "key": "jast-dancin",
+          "title": "Dancin",
+          "artists": "Jast",
+          "spotify": "7rANCqEygdRQAWQoIq3OVK",
+          "lane": "dark",
+          "why": "Cassian played it right before Where I'm From in his 4.5-hour sunrise set at Club Space Miami, and again in his Brooklyn Storehouse set. Jast also co-wrote Born Like That, which you kept."
+        },
+        {
+          "key": "hot-since-82-jem-cooke-buggin",
+          "title": "Buggin'",
+          "artists": "Hot Since 82, Jem Cooke",
+          "spotify": "1XjwDATqnpMAf3tWfjHlFb",
+          "lane": "groovy",
+          "why": "Hot Since 82 played it in his 10-year retrospective set at KOKO London. It's the full 8-minute version, a vocal groover from the artist behind Veins that leans dark."
+        },
+        {
+          "key": "traumer-cyclo",
+          "title": "Cyclo",
+          "artists": "Traumer",
+          "spotify": "5nlqbMgAnOhqX1FR8n7rnW",
+          "lane": "groovy",
+          "why": "Hot Since 82 played it late in the same KOKO set, after his Argy & MAMA Recluse remix. It's a stripped, rolling 126 BPM track with a long intro, so it could bridge your Bibi groovers into the darker tracks."
+        }
+      ]
     }
   ],
   "history": [
